@@ -1,6 +1,6 @@
 Lorem ipsum (general description and summary of third party integrations)
 
-## List of integrations:
+# List of integrations:
 ### [Salesforce](https://employees.intellum.com/student/page/450659)  
 General description...
 
