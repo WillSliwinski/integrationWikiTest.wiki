@@ -14,7 +14,7 @@ Limitations:
 * Lorem ipsum
 * Lorem ipsum
 ***
-[Exceed-Salesforce App](https://docs.google.com/document/d/17iUddQBzByfMwUnK-LE3jPa8fvki7KGNKArKkLD1hsM/edit#heading=h.37hypfq30f4q)
+### [Exceed-Salesforce App](https://docs.google.com/document/d/17iUddQBzByfMwUnK-LE3jPa8fvki7KGNKArKkLD1hsM/edit#heading=h.37hypfq30f4q)
 General description...
 
 Uses:
@@ -27,20 +27,20 @@ Limitations:
 * Lorem ipsum
 * Lorem ipsum
 ***
-[Video Support](https://employees.intellum.com/student/page/544948)
+### [Video Support](https://employees.intellum.com/student/page/544948)
 
-[Admin Integrations](https://employees.intellum.com/student/page/445395)
+### [Admin Integrations](https://employees.intellum.com/student/page/445395)
 
-[Third party integrations and new features presentation](https://employees.intellum.com/student/page/854053)
+### [Third party integrations and new features presentation](https://employees.intellum.com/student/page/854053)
 
-[LinkedIn Learning](https://employees.intellum.com/student/page/780695)
+### [LinkedIn Learning](https://employees.intellum.com/student/page/780695)
 
-[Web Conferencing](https://employees.intellum.com/student/page/570971)
+### [Web Conferencing](https://employees.intellum.com/student/page/570971)
 
-[OneTrust Cookie Banner](https://employees.intellum.com/student/page/719838)
+### [OneTrust Cookie Banner](https://employees.intellum.com/student/page/719838)
 
-[BlueJeans](https://employees.intellum.com/student/path/717206)
+### [BlueJeans](https://employees.intellum.com/student/path/717206)
 
-[Mailchimp](https://employees.intellum.com/student/page/618878)
+### [Mailchimp](https://employees.intellum.com/student/page/618878)
 
-[BlueJeans/Zoom Meetings/Google Meet](https://docs.google.com/document/d/11yYBUfR-lLozFsjBao9XfCbJa-bDy0Rm4rtEeMjd3Ys/edit)
+### [BlueJeans/Zoom Meetings/Google Meet](https://docs.google.com/document/d/11yYBUfR-lLozFsjBao9XfCbJa-bDy0Rm4rtEeMjd3Ys/edit)
