@@ -1,4 +1,4 @@
-Lorem ipsum (general description and summary of third party integrations)
+Lorem ipsum, this page provides links to general documentation for each of our third party integration services. (general description and summary of third party integrations)
 
 ## List of integrations:
 * [Salesforce](https://employees.intellum.com/student/page/450659)
