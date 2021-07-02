@@ -15,7 +15,18 @@ Limitations:
 * Lorem ipsum
 ***
 [Exceed-Salseforce App](https://docs.google.com/document/d/17iUddQBzByfMwUnK-LE3jPa8fvki7KGNKArKkLD1hsM/edit#heading=h.37hypfq30f4q)
+General description...
 
+Uses:
+* Lorem ipsum
+* Lorem ipsum
+* Lorem ipsum
+
+Limitations:
+* Lorem ipsum
+* Lorem ipsum
+* Lorem ipsum
+***
 [Video Support](https://employees.intellum.com/student/page/544948)
 
 [Admin Integrations](https://employees.intellum.com/student/page/445395)
