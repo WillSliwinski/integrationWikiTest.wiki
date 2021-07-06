@@ -1,6 +1,6 @@
 Lorem ipsum, this page provides links to general documentation for each of our third party integration services. (general description and summary of third party integrations)
 
-This page provides links to the Exceed documentation pages for our third party integrations
+This page provides links to the Exceed documentation pages for our third party integrations. These pages can be helpful to have on hand during scoping calls, as well as in general, as they give an outline of how to implement the integrations as well as what their uses are. 
 
 # List of integrations:
  * [Salesforce](https://employees.intellum.com/student/page/450659)
