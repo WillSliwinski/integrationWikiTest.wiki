@@ -1,5 +1,7 @@
 Lorem ipsum, this page provides links to general documentation for each of our third party integration services. (general description and summary of third party integrations)
 
+This page provides links to the Exceed documentation pages for our third party integrations
+
 # List of integrations:
  * [Salesforce](https://employees.intellum.com/student/page/450659)
  * [Exceed-Salseforce App](https://docs.google.com/document/d/17iUddQBzByfMwUnK-LE3jPa8fvki7KGNKArKkLD1hsM/edit#heading=h.37hypfq30f4q)
